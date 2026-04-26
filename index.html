@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portfolio professionnel de développeur fullstack mobile - React Native, Flutter, Node.js">
+    <meta name="author" content="ADJIBI AUREL">
+    <title>ADJIBI AUREL  | Développeur Fullstack Mobile</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts (moderne) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Library (animations au scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Curseur personnalisé -->
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-text">Aurel.Dev</span>
+            <span class="logo-dot"></span>
+        </div>
+        <div class="nav-links">
+            <a href="#accueil" class="nav-link active">Accueil</a>
+            <a href="#competences" class="nav-link">Compétences</a>
+            <a href="#projets" class="nav-link">Projets</a>
+            <a href="#apropos" class="nav-link">À propos</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#accueil">Accueil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<main>
+    <!-- Section Accueil / Hero -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-up">
+                <i class="fas fa-code"></i> Disponible pour missions et pour création de sites web et d'application Mobile 
+            </div>
+            
+            <div class="hero-text">
+                <h1 data-aos="fade-up" data-aos-delay="100">
+                    <span class="greeting">👋 Bonjou/Bonsoir, je suis</span>
+                    <span class="name">AUREL ADJIBI</span>
+                </h1>
+                
+                <div class="typing-wrapper" data-aos="fade-up" data-aos-delay="200">
+                    <span class="prefix">Je suis </span>
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                
+                <p data-aos="fade-up" data-aos-delay="300">
+                    Développeur fullstack mobile passionné par la création de site web et d'applications 
+                    performantes, élégantes et centrées sur l'utilisateur. 
+                    Je transforme vos idées en expériences mobiles exceptionnelles.
+                </p>
+                
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#projets" class="btn btn-primary">
+                        <i class="fas fa-arrow-down"></i> Voir mes travaux
+                    </a>
+                   
+                    </a>
+                </div>
+                
+                <div class="hero-contact" data-aos="fade-up" data-aos-delay="500">
+                    <a href="mailto:aureladjibi40@email.com" class="contact-chip">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                    <a href="https://wa.me/2290198588822" target="_blank" class="contact-chip">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="https://github.com/adjibiaurel40-create" target="_blank" class="contact-chip">
+                        <i class="fab fa-github"></i> Mon GitHub
+                   </a>
+                </div>
+            </div>
+            
+            <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                <div class="image-wrapper">
+                    <img src="ma phot.jpg" alt="ADIBI AUREL" id="profilePhoto">
+                    <div class="image-border"></div>
+                </div>
+                <div class="stats-card">
+                    <div class="stat">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Années d'exp.</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Projets livrés</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span>
+                        <span class="stat-label">Clients satisfaits</span>
+                        <span class="stat-suffix">%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Découvrir</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Mon arsenal technique</span>
+            <h2>Compétences & Technologies</h2>
+            <p>Des outils modernes pour des applications robustes et performantes</p>
+        </div>
+        
+        <div class="skills-grid" id="skillsGrid">
+            <!-- Les compétences seront chargées dynamiquement -->
+        </div>
+        
+        <div class="soft-skills" data-aos="fade-up">
+            <h3>Soft skills</h3>
+            <div class="soft-skills-list">
+                <span>🤝 Travail d'équipe</span>
+                <span>📊 Gestion de projet</span>
+                <span>🎯 Résolution de problèmes</span>
+                <span>📈 Agile/Scrum</span>
+                <span>🗣️ Communication technique</span>
+                <span>🚀 Veille technologique</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets avec filtrage -->
+    <section id="projets" class="projects-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Réalisations</span>
+            <h2>Projets récents</h2>
+            <p>Des sites web complets, du frontend au backend</p>
+        </div>
+        
+        <div class="filter-container" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">📱 Tous</button>
+            <button class="filter-btn" data-filter="React Native">🌐 Sites Web</button>
+            <button class="filter-btn" data-filter="Flutter">📲 Apps Mobiles</button>
+            <button class="filter-btn" data-filter="Node.js">🔗 Fullstack</button>
+            <button class="filter-btn" data-filter="Firebase">⚛️ React/React Native</button>
+        </div>
+        
+        <div class="projects-grid" id="projectsGrid">
+            <!-- Les projets seront chargés dynamiquement -->
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section class="about-section">
+  <div class="about-card">
+
+    <h2 class="about-title">À propos de moi</h2>
+
+    <p>
+      Passionné par le développement web et mobile depuis plus de 4 ans, j'ai eu l'opportunité de travailler sur des projets variés, allant de l'application startup à la solution d'entreprise.
+    </p>
+
+    <p>
+      Mon approche : du code propre, des architectures solides et une expérience utilisateur irréprochable. Je maîtrise l'ensemble du cycle de vie d'un site web, de la conception au déploiement.
+    </p>
+
+    <p>
+      En dehors du code, je suis passionné par la veille technologique, le partage de connaissances et les projets open source.
+    </p>
+
+    <div class="about-info">
+      <span class="info-badge">Disponibilité : Immédiate</span>
+      <span class="info-badge">Statut : Freelance / CDI</span>
+      <span class="info-badge">Localisation : Bénin - Cotonou / Remote</span>
+    </div>
+
+    <div class="about-certifications">
+      <strong>Nos services :</strong><br><br>
+      Site dynamique, site vitrine (entreprise), site personnel, site de réservation (hôtel, transport), blog, site d’actualité (news), magazine en ligne, boutique en ligne, plateforme de cours, sites d’école, freelance / consulting, site de prise de rendez-vous, sites d’entreprise, présentation de société, services + contact, sites événementiels (mariage, concert, conférence), sites gouvernementaux (services publics, informations officielles), sites spécialisés (immobilier, santé, finance, voyage).
+    </div>
+
+    <div class="about-stats">
+      <div class="about-stat">
+        <h3>4+</h3>
+        <p>Années d'expérience</p>
+      </div>
+    </div>
+
+    <div class="about-signature">
+      Code is poetry, mobile is magic
+    </div>
+
+  </div>
+</section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Me contacter</span>
+            <h2>Parlons de votre projet</h2>
+            <p>Une idée ? Un besoin ? Je suis à votre écoute</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-card">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:adjibiaurel40@email.com">Email</a>
+                        <p>Réponse sous 24h</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/2290198588822">+229 01 98 58 88 22</a>
+                        <p>Disponible 7j/7</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="adjibiaurel40">github.com/adjibiaurel40</a>
+                        <p>Voir mon code</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fab fa-Appel Téléphonique"></i>
+                    <div>
+                        <h4>Appel Téléphonique</h4>
+                        <a href="#">+229 01 98 58 88 22</a>
+                        <p>Pour plus d'informations</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form" data-aos="fade-left">
+                <h3>Envoyez-moi un message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i> Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 AUREL Dev - Développeur web Fullstack Mobile</p>
+        <div class="footer-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Toast notification -->
+<div id="toast" class="toast"></div>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
